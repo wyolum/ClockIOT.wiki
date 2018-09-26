@@ -1,7 +1,7 @@
-* ON Boot
+1. ON Boot
 ..*Enter
 ..*INC
 ..*DEC
 ..*MODE
 
-* RunTime
+1. RunTime
