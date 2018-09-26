@@ -1,5 +1,5 @@
 1. ON Boot
-..* Enter
+⋅⋅* Enter
 ..* INC
 ..* DEC
 ..* MODE
