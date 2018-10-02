@@ -6,6 +6,7 @@ Testing
 - Hold Enter to configure MQTT server
 - Hold Inc to 
 - Hold MODE+INC+ENTER to do factory reset
+- RST to reboot
 
 2. RunTime
 - Mode, change animation
