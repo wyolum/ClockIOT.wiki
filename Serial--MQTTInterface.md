@@ -1,0 +1,26 @@
+ClockIOT has both a mqtt interface and a serial interface which mirrors the mqtt interface.  Here are the parameters:
+
+Connection:
+  * Baudrate -- 115200
+  * Linux -- /dev/
+  * Mac -- /dev/cu.SLAB_USBtoUART*
+  * PC -- 
+
+Serial Messages:
+  The message format is based on MQTT with the topic and payload separated by to forward slashes topic//payload. Example: clockiot/display_idx//2 sets the display indxe to 2.
+
+topic//payload.
+  * clockiot/timezone_offset -- No longer used (use buttons/ or ip lookup)
+  * clockiot/add_to_timezone -- No longer used (use buttons/ or ip lookup)
+  * clockiot/display_idx -- payload ~ 0 to N_displays - 1, set displayed animation
+  * clockiot/next_display -- payload ~ NA, switch to next display, wrap around to beginning
+  * clockiot/brighter -- payload ~ NA, double brightness of display
+  * clockiot/dimmer -- payload ~ NA, half brightness of display
+  * clockiot/flip_display -- payload ~ NA, flip display top-to-bottom for assembly flexibility
+  * clockiot/mqtt_ip -- payload ~ formatted IP address of mqtt server: example "192.168.1.159"
+TODO:
+  * clockiot/settime -- payload ~ unix time seconds since 1 January 1970
+  * clockiot/request_ip -- payload ~ NA, request ip address of ClockIOT esp32 if connected or 255.255.255.255 if not set
+  * clockiot/request_mqtt_ip -- payload ~ NA, request mqtt ip address (255.255.255.255 if not used)
+  * clockiot/use_wifi -- payload ~ NA, set use_wifi flag to true
+  * clockiot/stand_alone -- payload ~ NA, set use_wifi flag to false
