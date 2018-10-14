@@ -1,7 +1,7 @@
 # First turn on (one time wifi setup)
 By default, ClockIOT expects to be in range of a wifi hotspot.  When the ClockIOT boots for the first time, it will create a temporary WiFi hotspot called "KLOK" and display "KLOK" using the letters on the faceplate as pixels:
 
-![Startup](https://wyolum.com/docs/ClockIOT/Images/Screen%20Shot%202018-10-07%20at%2012.15.38%20PM.png)
+![Startup](https://github.com/wyolum/ClockIOT/blob/master/Wiki/Images/klok.png)
 
 Using a computer or smart phone, find and join the "KLOK" network.
 ![WiFi Hotspot](https://wyolum.com/docs/ClockIOT/Images/Screen%20Shot%202018-10-07%20at%2012.08.35%20PM.png)
