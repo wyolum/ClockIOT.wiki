@@ -24,3 +24,6 @@ TODO:
   * clockiot/request_mqtt_ip -- payload ~ NA, request mqtt ip address (255.255.255.255 if not used)
   * clockiot/use_wifi -- payload ~ NA, set use_wifi flag to true
   * clockiot/stand_alone -- payload ~ NA, set use_wifi flag to false
+
+
+![network diagram](https://github.com/wyolum/ClockIOT/blob/master/Wiki/Images/path8313.png)
