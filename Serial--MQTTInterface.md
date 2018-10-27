@@ -6,6 +6,9 @@ Connection:
   * Mac -- /dev/cu.SLAB_USBtoUART*
   * PC -- 
 
+TODO:
+  * add color setting command with #RRGGBB interface.  set color from app.
+
 Serial Messages:
   The message format is based on MQTT with the topic and payload separated by to forward slashes topic//payload. Example: clockiot/display_idx//2 sets the display indxe to 2.
 
