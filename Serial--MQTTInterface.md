@@ -6,9 +6,6 @@ Connection:
   * Mac -- /dev/cu.SLAB_USBtoUART*
   * PC -- 
 
-TODO:
-  * add color setting command with #RRGGBB interface.  set color from app.
-
 Serial Messages:
   The message format is based on MQTT with the topic and payload separated by to forward slashes topic//payload. Example: clockiot/display_idx//2 sets the display indxe to 2.
 
@@ -21,6 +18,7 @@ topic//payload.
   * clockiot/dimmer -- payload ~ NA, half brightness of display
   * clockiot/flip_display -- payload ~ NA, flip display top-to-bottom for assembly flexibility
   * clockiot/mqtt_ip -- payload ~ formatted IP address of mqtt server: example "192.168.1.159"
+  * clockiot/set_rgb -- payload ~ 6-byte hex formatted color string: example "ff0000" is RED
 TODO:
   * clockiot/settime -- payload ~ unix time seconds since 1 January 1970
   * clockiot/request_ip -- payload ~ NA, request ip address of ClockIOT esp32 if connected or 255.255.255.255 if not set
