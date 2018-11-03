@@ -13,6 +13,7 @@ topic//payload.
   * clockiot/timezone_offset -- payload ~ seconds from UTC
   * clockiot/add_to_timezone -- payload ~ seconds to add to current timezone offset
   * clockiot/get_displays, return json list of strings of display names with current display index in "display_idx"
+  {"displays":["Plain","The Matrix","Word Drop","Solid Color"],"display_idx":"0"}
   * clockiot/display_idx//[[display#]] -- payload ~ 0 to N_displays - 1, set displayed animation
   * clockiot/next_display -- payload ~ NA, switch to next display, wrap around to beginning
   * clockiot/brighter -- payload ~ NA, double brightness of display
