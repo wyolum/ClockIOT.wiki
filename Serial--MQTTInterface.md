@@ -19,13 +19,14 @@ topic//payload.
   * clockiot/flip_display -- payload ~ NA, flip display top-to-bottom for assembly flexibility
   * clockiot/mqtt_ip -- payload ~ formatted IP address of mqtt server: example "192.168.1.159"
   * clockiot/set_rgb -- payload ~ 6-byte hex formatted color string: example "ff0000" is RED
-TODO:
+[[TODO:]]
   * clockiot/settime -- payload ~ unix time seconds since 1 January 1970
   * clockiot/request_ip -- payload ~ NA, request ip address of ClockIOT esp32 if connected or 255.255.255.255 if not set
   * clockiot/request_mqtt_ip -- payload ~ NA, request mqtt ip address (255.255.255.255 if not used)
   * clockiot/use_wifi -- payload ~ NA, set use_wifi flag to true
   * clockiot/stand_alone -- payload ~ NA, set use_wifi flag to false
   * clockiot/set_display//[[display#]]
+  * clockiot/get_displays, return json list of strings of display names
 
 
 ![network diagram](https://github.com/wyolum/ClockIOT/blob/master/Wiki/Images/path8313.png)
