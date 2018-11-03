@@ -12,7 +12,7 @@ Serial Messages:
 topic//payload.
   * clockiot/timezone_offset -- payload ~ seconds from UTC
   * clockiot/add_to_timezone -- payload ~ seconds to add to current timezone offset
-  * clockiot/display_idx -- payload ~ 0 to N_displays - 1, set displayed animation
+  * clockiot/display_idx//[[display#]] -- payload ~ 0 to N_displays - 1, set displayed animation
   * clockiot/next_display -- payload ~ NA, switch to next display, wrap around to beginning
   * clockiot/brighter -- payload ~ NA, double brightness of display
   * clockiot/dimmer -- payload ~ NA, half brightness of display
@@ -25,7 +25,6 @@ topic//payload.
   * clockiot/request_mqtt_ip -- payload ~ NA, request mqtt ip address (255.255.255.255 if not used)
   * clockiot/use_wifi -- payload ~ NA, set use_wifi flag to true
   * clockiot/stand_alone -- payload ~ NA, set use_wifi flag to false
-  * clockiot/set_display//[[display#]]
   * clockiot/get_displays, return json list of strings of display names
 
 
