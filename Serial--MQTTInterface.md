@@ -10,7 +10,7 @@ Serial Messages:
   The message format is based on MQTT with the topic and payload separated by to forward slashes topic//payload. Example: clockiot/display_idx//2 sets the display indxe to 2.
 
 topic//payload.
-  * clockiot/timezone_offset -- payload ~ seconds from UTC
+  * clockiot/timezone_offset -- payload ~ seconds from UTC ("IP" --> gets timezone from IP address)
   * clockiot/add_to_timezone -- payload ~ seconds to add to current timezone offset
   * clockiot/get_displays, return json list of strings of display names with current display index in "display_idx"
   {"displays":["Plain","The Matrix","Word Drop","Solid Color"],"display_idx":"0"}
