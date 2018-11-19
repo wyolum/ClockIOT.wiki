@@ -7,7 +7,7 @@ Connection:
   * PC -- 
 
 Serial Messages:
-  The message format is based on MQTT with the topic and payload separated by to forward slashes topic//payload. Example: clockiot/display_idx//2 sets the display indxe to 2.
+  The message format is based on MQTT with the topic and payload separated by two forward slashes topic//payload. Example: clockiot/display_idx//2 sets the display index to 2.
 
 topic//payload.
   * clockiot/timezone_offset -- payload ~ seconds from UTC ("IP" --> gets timezone from IP address)
