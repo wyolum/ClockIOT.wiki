@@ -17,7 +17,7 @@ And ClockIOT will store them and reset.
 
 Once on the internet, ClockIOT will look up the UTC (Zulu) time using NTP, and your timezone from wyolum.com courtousy of ipapi.co.  And you are all set!!
 
-Follow [this link](http://wyolum.com/clockiot/UI/index.html) to control the clock:
+Follow [this link](wyolum.com/clockiot/UI/index.html) to control the clock:
  
 ![AllSet](https://github.com/wyolum/ClockIOT/blob/master/Wiki/Images/ClockIOT_Running.jpg)
 
