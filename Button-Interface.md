@@ -5,7 +5,6 @@ Testing
 - Hold MODE, 
   Toggle use_wifi.  
     If use_wifi == false: Got to Set Time Mode (see below)
-- ~~Hold-Enter to configure MQTT server~~ --> use web sockets to configure mqtt
 - Hold Inc to 
 - Hold MODE+ENTER to do factory reset
 - RST to reboot
