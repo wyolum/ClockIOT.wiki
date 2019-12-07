@@ -5,3 +5,7 @@
 1. Start Arduino and select the WEMOS LOLIN32 board from the "tools->Board" menu
 1. Download and unzip ClockIOT repository (ClockIOT_master.zip)
 1. Set arduino library path to "<path_to_ClockIOT_folder>/arduino".  On my computer this is "/Users/Justin/tmp/ClockIOT_master/arduino" as seen below.  Replace "/Users/Justin/code" to the location of the top level ClockIOT_master directory.
+1. Restart Arduino, open File->Sketchbook->ClockIOT
+1. Before plugging ClockIOT in, note port options, then plug ClockIOT into USB port.  Select newest port (Tools->port)
+1. Click upload and cross fingers!
+1. If you have any issues, post a github issue with your operating system and version, arduino version, and complete error message.
