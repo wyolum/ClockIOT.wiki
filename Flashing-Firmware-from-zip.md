@@ -17,3 +17,4 @@
 ![Select Board](https://github.com/wyolum/ClockIOT/blob/master/Wiki/Images/ClockIOT_Flash_08.png)
 ![Select Board](https://github.com/wyolum/ClockIOT/blob/master/Wiki/Images/ClockIOT_Flash_08.1.png)
 1. If you have any issues, post a github issue with your operating system and version, arduino version, and complete error message.
+1. Now go to [QuickStart](https://github.com/wyolum/ClockIOT/wiki/Quick-Start) to complete the setup
