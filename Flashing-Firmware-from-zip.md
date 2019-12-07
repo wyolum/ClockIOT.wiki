@@ -8,7 +8,12 @@
 ![Select Board](https://github.com/wyolum/ClockIOT/blob/master/Wiki/Images/ClockIOT_Flash_04.png)
 ![Select Board](https://github.com/wyolum/ClockIOT/blob/master/Wiki/Images/ClockIOT_Flash_04.1.png)
 1. Set arduino library path to "<path_to_ClockIOT_folder>/arduino".  On my computer this is "/Users/Justin/tmp/ClockIOT_master/arduino" as seen below.  Replace "/Users/Justin/code" to the location of the top level ClockIOT_master directory.
+![Select Board](https://github.com/wyolum/ClockIOT/blob/master/Wiki/Images/ClockIOT_Flash_05.png)
 1. Restart Arduino, open File->Sketchbook->ClockIOT
+![Select Board](https://github.com/wyolum/ClockIOT/blob/master/Wiki/Images/ClockIOT_Flash_07.png)
+![Select Board](https://github.com/wyolum/ClockIOT/blob/master/Wiki/Images/ClockIOT_Flash_07.1.png)
 1. Before plugging ClockIOT in, note port options, then plug ClockIOT into USB port.  Select newest port (Tools->port it may already be selected for you)
 1. Click upload and cross fingers!
+![Select Board](https://github.com/wyolum/ClockIOT/blob/master/Wiki/Images/ClockIOT_Flash_08.png)
+![Select Board](https://github.com/wyolum/ClockIOT/blob/master/Wiki/Images/ClockIOT_Flash_08.1.png)
 1. If you have any issues, post a github issue with your operating system and version, arduino version, and complete error message.
