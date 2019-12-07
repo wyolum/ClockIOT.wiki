@@ -1,5 +1,6 @@
 1. Install Arduino for your operating system (tested on 1.8.7)
 . https://www.arduino.cc/en/main/software
+
 1. Install ESP32 support 
 . https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/
 1. Start Arduino and select the WEMOS LOLIN32 board from the "tools->Board" menu
