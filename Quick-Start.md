@@ -15,7 +15,7 @@ Enter your wifi credentials.
 And ClockIOT will store them and reset.
 ![Reset](https://github.com/wyolum/ClockIOT/blob/master/Wiki/Images/saved.png)
 
-Once on the internet, ClockIOT will look up the UTC (Zulu) time using NTP, and your timezone from wyolum.com courtousy of ipapi.co.  And you are all set!!
+Once on the internet, ClockIOT will look up the UTC (Zulu) time using NTP, and your timezone from wyolum.com.  And you are all set!!
 
 Follow http://www.wyolum.com/clockiot/UI/ to control the clock.
 ![AllSet](https://github.com/wyolum/ClockIOT/blob/master/Wiki/Images/ClockIOT_Running.jpg)
